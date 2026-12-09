@@ -2,4 +2,7 @@ venv/
 __pycache__/
 uploads/
 outputs/
+.envnode_modules/
+.venv/
 .env
+__pycache__/
